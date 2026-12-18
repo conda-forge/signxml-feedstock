@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: signxml
-  version: "5.4.0"
+  version: "5.4.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: ea2cd064d6f8b512e7d9420b61f585eae1f411bb5fba4e909c4d67806c3aa704
+  sha256: 81c0847d6d3b874be8e6e371f6be8e099cd4f86cc8ca8ac875df09ecb9eb7d17
 
 build:
   number: 0
