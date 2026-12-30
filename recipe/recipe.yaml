@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: signxml
-  version: "5.5.2"
+  version: "5.6.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 03b0dab2262bd9e5f0d80c246d1d8499c538fe9efa267ea43aa636f9bec1edb1
+  sha256: 9100ec18dfda623ff7812b89cf9ebe35f22c61e06a98e6abd8b5b117bfeae2b5
 
 build:
   number: 0
@@ -25,9 +25,10 @@ requirements:
     - hatch-vcs
   run:
     - certifi >=2023.11.17
-    - cryptography >=45
+    - cryptography >=50
     - lxml >=5.2.1,<7
     - python >=${{ python_min }}
+    - tsp-client >=1.3.0
 tests:
   - python:
       imports:
